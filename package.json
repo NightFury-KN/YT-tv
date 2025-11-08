@@ -1,0 +1,12 @@
+{
+  "name": "youtube-tv-viewer",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "https://github.com/castlabs/electron-releases#v37.0.0+wvcus"
+  }
+  
+}
